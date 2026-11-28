@@ -2,6 +2,9 @@
 
 A beginner-to-intermediate capstone project using Machine Learning, NLP, and an Artificial Neural Network (ANN).
 
+## Live Demo
+- [Customer Feedback Analyzer · Streamlit](https://customer-feedback-analyzer-hfoaxqj6gusin3gczga6y4.streamlit.app/)
+
 ## What it predicts
 For a customer feedback message, the app predicts:
 1. **Sentiment:** Positive, Neutral, or Negative
